@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="LambdaTest Certification Suite" parallel="tests" thread-count="2">
+
+    <!-- Browser 1: Windows 11 + Chrome -->
+    <test name="Windows11-Chrome">
+        <parameter name="browser" value="Chrome"/>
+        <parameter name="version" value="latest"/>
+        <parameter name="os" value="Windows 11"/>
+        <classes>
+            <class name="dushyant.testmu.Scenario1Test"/>
+            <class name="dushyant.testmu.Scenario2Test"/>
+            <class name="dushyant.testmu.Scenario3Test"/>
+        </classes>
+    </test>
+
+    <!-- Browser 2: macOS Sequoia + Safari -->
+    <test name="macOS-Sequoia-Safari">
+        <parameter name="browser" value="Safari"/>
+        <parameter name="version" value="latest"/>
+        <parameter name="os" value="macOS Sequoia"/>
+        <classes>
+            <class name="dushyant.testmu.Scenario1Test"/>
+            <class name="dushyant.testmu.Scenario2Test"/>
+            <class name="dushyant.testmu.Scenario3Test"/>
+        </classes>
+    </test>
+
+</suite>

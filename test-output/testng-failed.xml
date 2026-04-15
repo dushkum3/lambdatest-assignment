@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [LambdaTest Certification Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="macOS-Sequoia-Safari(failed)">
+    <parameter name="os" value="macOS Sequoia"/>
+    <parameter name="browser" value="Safari"/>
+    <parameter name="version" value="latest"/>
+    <classes>
+      <class name="dushyant.testmu.Scenario2Test">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="sliderTest"/>
+        </methods>
+      </class> <!-- dushyant.testmu.Scenario2Test -->
+    </classes>
+  </test> <!-- macOS-Sequoia-Safari(failed) -->
+</suite> <!-- Failed suite [LambdaTest Certification Suite] -->

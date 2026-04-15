@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-15T18:03:14 IST" name="LambdaTest Certification Suite" finished-at="2026-04-15T18:05:32 IST" duration-ms="138235">
+    <groups>
+    </groups>
+    <test started-at="2026-04-15T18:03:14 IST" name="macOS-Sequoia-Safari" finished-at="2026-04-15T18:05:23 IST" duration-ms="129059">
+      <class name="dushyant.testmu.Scenario1Test">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:dushyant.testmu.Scenario1Test@1d119efb]" started-at="2026-04-15T18:03:14 IST" name="setUp" finished-at="2026-04-15T18:03:27 IST" duration-ms="12599" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Safari]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[macOS Sequoia]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="simpleFormTest()[pri:0, instance:dushyant.testmu.Scenario1Test@1d119efb]" started-at="2026-04-15T18:03:27 IST" name="simpleFormTest" finished-at="2026-04-15T18:04:23 IST" duration-ms="55965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- simpleFormTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dushyant.testmu.Scenario1Test@1d119efb]" started-at="2026-04-15T18:04:23 IST" name="tearDown" finished-at="2026-04-15T18:04:23 IST" duration-ms="63" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dushyant.testmu.Scenario1Test -->
+      <class name="dushyant.testmu.Scenario2Test">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:dushyant.testmu.Scenario2Test@659a969b]" started-at="2026-04-15T18:04:23 IST" name="setUp" finished-at="2026-04-15T18:04:32 IST" duration-ms="9554" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Safari]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[macOS Sequoia]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sliderTest()[pri:0, instance:dushyant.testmu.Scenario2Test@659a969b]" started-at="2026-04-15T18:04:32 IST" name="sliderTest" finished-at="2026-04-15T18:04:52 IST" duration-ms="19393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sliderTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dushyant.testmu.Scenario2Test@659a969b]" started-at="2026-04-15T18:04:52 IST" name="tearDown" finished-at="2026-04-15T18:04:52 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dushyant.testmu.Scenario2Test -->
+      <class name="dushyant.testmu.Scenario3Test">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:dushyant.testmu.Scenario3Test@76908cc0]" started-at="2026-04-15T18:04:52 IST" name="setUp" finished-at="2026-04-15T18:05:03 IST" duration-ms="10530" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Safari]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[macOS Sequoia]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="inputFormTest()[pri:0, instance:dushyant.testmu.Scenario3Test@76908cc0]" started-at="2026-04-15T18:05:03 IST" name="inputFormTest" finished-at="2026-04-15T18:05:23 IST" duration-ms="20381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputFormTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dushyant.testmu.Scenario3Test@76908cc0]" started-at="2026-04-15T18:05:23 IST" name="tearDown" finished-at="2026-04-15T18:05:23 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dushyant.testmu.Scenario3Test -->
+    </test> <!-- macOS-Sequoia-Safari -->
+    <test started-at="2026-04-15T18:03:14 IST" name="Windows11-Chrome" finished-at="2026-04-15T18:05:32 IST" duration-ms="138235">
+      <class name="dushyant.testmu.Scenario1Test">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:dushyant.testmu.Scenario1Test@14d3bc22]" started-at="2026-04-15T18:03:14 IST" name="setUp" finished-at="2026-04-15T18:03:28 IST" duration-ms="13833" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Windows 11]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="simpleFormTest()[pri:0, instance:dushyant.testmu.Scenario1Test@14d3bc22]" started-at="2026-04-15T18:03:28 IST" name="simpleFormTest" finished-at="2026-04-15T18:04:29 IST" duration-ms="61492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- simpleFormTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dushyant.testmu.Scenario1Test@14d3bc22]" started-at="2026-04-15T18:04:30 IST" name="tearDown" finished-at="2026-04-15T18:04:30 IST" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dushyant.testmu.Scenario1Test -->
+      <class name="dushyant.testmu.Scenario2Test">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:dushyant.testmu.Scenario2Test@51e5fc98]" started-at="2026-04-15T18:04:30 IST" name="setUp" finished-at="2026-04-15T18:04:39 IST" duration-ms="8565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Windows 11]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sliderTest()[pri:0, instance:dushyant.testmu.Scenario2Test@51e5fc98]" started-at="2026-04-15T18:04:39 IST" name="sliderTest" finished-at="2026-04-15T18:05:00 IST" duration-ms="21705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sliderTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dushyant.testmu.Scenario2Test@51e5fc98]" started-at="2026-04-15T18:05:00 IST" name="tearDown" finished-at="2026-04-15T18:05:01 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dushyant.testmu.Scenario2Test -->
+      <class name="dushyant.testmu.Scenario3Test">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:dushyant.testmu.Scenario3Test@7c469c48]" started-at="2026-04-15T18:05:01 IST" name="setUp" finished-at="2026-04-15T18:05:08 IST" duration-ms="7365" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Windows 11]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="inputFormTest()[pri:0, instance:dushyant.testmu.Scenario3Test@7c469c48]" started-at="2026-04-15T18:05:08 IST" name="inputFormTest" finished-at="2026-04-15T18:05:32 IST" duration-ms="23704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputFormTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dushyant.testmu.Scenario3Test@7c469c48]" started-at="2026-04-15T18:05:32 IST" name="tearDown" finished-at="2026-04-15T18:05:32 IST" duration-ms="434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dushyant.testmu.Scenario3Test -->
+    </test> <!-- Windows11-Chrome -->
+  </suite> <!-- LambdaTest Certification Suite -->
+</testng-results>
